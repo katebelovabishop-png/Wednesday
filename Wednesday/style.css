@@ -1,0 +1,124 @@
+/* Variáveis de Cores e Fontes */
+:root {
+    --preto-profundo: #0a0a0a;
+    --cinza-sombrio: #1a1a1a;
+    --roxo-nevermore: #4b0082;
+    --branco-fantasmagorico: #e0e0e0;
+    --fonte-titulo: 'Cinzel', serif;
+    --fonte-corpo: 'Playfair Display', serif;
+    --fonte-maquina: 'Special Elite', system-ui;
+}
+
+/* Configurações Gerais */
+body {
+    background-color: var(--preto-profundo);
+    color: var(--branco-fantasmagorico);
+    font-family: var(--fonte-corpo);
+    margin: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: black;
+    padding: 3rem 1rem;
+    text-align: center;
+    border-bottom: 3px solid var(--roxo-nevermore);
+}
+
+h1 {
+    font-family: var(--fonte-titulo);
+    font-size: clamp(2rem, 8vw, 4rem);
+    letter-spacing: 8px;
+    margin: 0;
+    color: white;
+    text-shadow: 0 0 15px var(--roxo-nevermore);
+}
+
+.quote {
+    font-family: var(--fonte-maquina);
+    font-size: 1.1rem;
+    color: #888;
+    margin-top: 10px;
+}
+
+/* Layout */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+h2 {
+    font-family: var(--fonte-titulo);
+    border-bottom: 2px solid var(--roxo-nevermore);
+    padding-bottom: 10px;
+    margin-top: 60px;
+    color: var(--roxo-nevermore);
+    text-transform: uppercase;
+}
+
+/* Grid de Personagens */
+.grid-personagens {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    margin-top: 30px;
+}
+
+/* Estilização dos Cards */
+.card {
+    background-color: var(--cinza-sombrio);
+    border: 1px solid #252525;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-15px) scale(1.02);
+    border-color: var(--roxo-nevermore);
+    box-shadow: 0 10px 30px rgba(75, 0, 130, 0.3);
+}
+
+.card-img {
+    height: 350px;
+    background-size: cover;
+    background-position: center;
+    filter: grayscale(100%) sepia(20%);
+    transition: 0.6s ease;
+}
+
+.card:hover .card-img {
+    filter: grayscale(0%) sepia(0%);
+}
+
+.info {
+    padding: 20px;
+    text-align: center;
+}
+
+.info h4 {
+    margin: 10px 0 8px 0;
+    font-family: var(--fonte-titulo);
+    font-size: 1.3rem;
+}
+
+.tag {
+    font-family: var(--fonte-maquina);
+    font-size: 0.75rem;
+    background: var(--roxo-nevermore);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    letter-spacing: 1px;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 60px 20px;
+    margin-top: 80px;
+    background-color: #050505;
+    font-family: var(--fonte-maquina);
+    color: #555;
+}
